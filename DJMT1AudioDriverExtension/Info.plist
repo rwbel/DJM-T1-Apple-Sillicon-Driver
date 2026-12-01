@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.pioneer.driver.DJMT1Audio</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>DJMT1AudioDriverExtension</string>
+	<key>CFBundlePackageType</key>
+	<string>XPC!</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>2.0.0</string>
+	<key>CFBundleExecutable</key>
+	<string>DJMT1AudioDriverExtension</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>DJMT1Audio</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.pioneer.driver.DJMT1Audio</string>
+			<key>IOClass</key>
+			<string>DJMT1AudioDriverExtension</string>
+			<key>IOProviderClass</key>
+			<string>IOUSBHostDevice</string>
+			<key>idVendor</key>
+			<integer>2276</integer>
+			<key>idProduct</key>
+			<integer>350</integer>
+			<key>bConfigurationValue</key>
+			<integer>1</integer>
+			<key>bInterfaceNumber</key>
+			<integer>0</integer>
+		</dict>
+	</dict>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright 2026 Pioneer DJ Corporation.</string>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.driverkit.driver</key>
+		<string>1.0.0</string>
+	</dict>
+	<key>DTCompiler</key>
+	<string>com.apple.compilers.llvm.clang.1_0</string>
+	<key>DTPlatformVersion</key>
+	<string>27.0</string>
+	<key>DTSDKName</key>
+	<string>macosx27.0</string>
+</dict>
+</plist>
