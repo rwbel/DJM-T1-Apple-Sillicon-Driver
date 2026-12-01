@@ -1,7 +1,7 @@
 # Reverse Engineering Report: Pioneer DJM-T1 Audio Driver v1.2.0
 
 **Source:** `DJM-T1_M_1.2.0.dmg` (Pioneer DJ Corporation, 2015)
-**Extraction Path:** `/Users/rubenmartinez/Documents/Desarrollo/Driver/DJM-T1_M_1.2.0.dmg`
+**Extraction Path:** `<user_home>/Documents/Desarrollo/Driver/DJM-T1_M_1.2.0.dmg`
 **Analysis Date:** 2026-12-01
 
 ---
@@ -397,7 +397,7 @@ The driver implements a USB Audio Class 1.0/2.0 compliant device driver with Pio
 
 ## 10. Files Extracted for Analysis
 
-All files extracted to: `/Users/rubenmartinez/.hermes/cache/scratch/djm_driver/pkg_extracted/payload_extracted/`
+All files extracted to: `<scratch_directory>/pkg_extracted/payload_extracted/`
 
 Key binaries:
 - `1011/DJM-T1 USBAudio.kext/Contents/MacOS/DJM-T1 USBAudio` — kernel extension

@@ -1260,7 +1260,7 @@ let package = Package(
 ## 7. Files Extracted
 
 All original binaries extracted to:
-`/Users/rubenmartinez/.hermes/cache/scratch/djm_driver/pkg_extracted/payload_extracted/`
+`<scratch_directory>/pkg_extracted/payload_extracted/`
 
 Deep analysis report saved to:
-`/Users/rubenmartinez/.hermes/cache/scratch/djm_driver/DEEP_ANALYSIS_REPORT.md`
+`<report_directory>/DEEP_ANALYSIS_REPORT.md`
